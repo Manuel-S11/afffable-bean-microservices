@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+	<div th:fragment="cart" class="row my-3">
+
+		<div class="offset-md-10 col-md-2">
+
+
+			<h5>
+				<a th:href="@{/affable-bean/ui/cart-view}"> <img
+					th:src="@{/images/cart.gif}" alt="cartImage"/><span
+					th:text="${cartSize}" class="badge text-bg-success"></span>
+
+				</a>
+
+			</h5>
+
+		</div>
+
+	</div>
+
+</body>
+</html>

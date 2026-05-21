@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+	th:replace="~{layout/masterLayout :: layout(~{::main})}">
+
+<body>
+
+	<main role="main" class="min-vh-100 py-5">
+
+		<div class="container">
+
+			<!-- Header Section -->
+			<div class="text-center mb-5">
+				<h2 class="fw-bold text-dark">Checkout</h2>
+				<p class="text-muted col-md-6 mx-auto">
+					In order to purchase the products in your shopping cart, 
+					<strong>please provide us with the following information.</strong>
+				</p>
+			</div>
+
+			<!-- Form Layout -->
+			<div class="row justify-content-center">
+				<div class="col-12 col-md-8 col-lg-5">
+					
+					<div class="card border-0 shadow-sm rounded-4">
+						<div class="card-body p-4 p-sm-5">
+							
+							<form th:action="@{/affable-bean/ui/checkout-view}" method="post">
+								
+								<!-- Username Field -->
+								<div class="mb-4">
+									<label for="username" class="form-label fw-semibold text-secondary">Username</label> 
+									<input type="text" 
+										   id="username"
+										   class="form-control form-control-lg border-2 bg-light-focus" 
+										   name="username" 
+										   placeholder="Enter your username"
+										   required />
+								</div>
+								
+								<!-- Password Field -->
+								<div class="mb-4">
+									<label for="password" class="form-label fw-semibold text-secondary">Password</label> 
+									<input type="password" 
+										   id="password"
+										   class="form-control form-control-lg border-2" 
+										   name="password" 
+										   placeholder="••••••••"
+										   required />
+								</div>
+
+								<!-- Account Number Field -->
+								<div class="mb-4">
+									<label for="accountNumber" class="form-label fw-semibold text-secondary">Account Number</label> 
+									<input type="text" 
+										   id="accountNumber"
+										   class="form-control form-control-lg border-2" 
+										   name="accountNumber" 
+										   placeholder="e.g. 1234-5678-9012"
+										   required />
+								</div>
+
+								<!-- Submit Button -->
+								<button type="submit" class="btn btn-success btn-lg w-100 rounded-3 fw-bold shadow-sm mt-3 py-3">
+									Submit Purchase
+								</button>
+								
+							</form>
+							
+						</div>
+					</div>
+
+				</div>
+			</div>
+
+		</div>
+
+	</main>
+
+</body>
+</html>
